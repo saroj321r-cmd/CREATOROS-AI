@@ -154,14 +154,20 @@ npm run build
 
 ## Screenshots
 
-> Add real screenshots of your running application to a `docs/screenshots/` folder and update the paths below.
+### Dashboard
+![Dashboard](screenshots/Dashboard.png)
 
-- **Authentication (Sign In / Sign Up):** `![Auth Screen](docs/screenshots/auth.png)` *(placeholder)*
-- **Dashboard & Weekly Activity:** `![Dashboard](docs/screenshots/dashboard.png)` *(placeholder)*
-- **AI Script Generator:** `![Script Generator](docs/screenshots/script-generator.png)` *(placeholder)*
-- **Content Repurposing Studio:** `![Repurpose Content](docs/screenshots/repurpose.png)` *(placeholder)*
-- **Caption & Hook Generator:** `![Caption Generator](docs/screenshots/caption-generator.png)` *(placeholder)*
-- **Content Calendar & Idea Vault:** `![Calendar and Vault](docs/screenshots/calendar-vault.png)` *(placeholder)*
+### Content Calendar
+![Content Calendar](screenshots/Content_Calendar.png)
+
+### Idea Vault
+![Idea Vault](screenshots/Idea_Vault.png)
+
+### Script Generator
+![Script Generator](screenshots/Script_Generator.png)
+
+### Caption Generator
+![Caption Generator](screenshots/Caption_Generator.png)
 
 ---
 
